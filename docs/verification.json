@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "Battle",
+    "resolution_width": 2560,
+    "resolution_height": 1440,
+    "rtx_requested": true,
+    "dlss_quality_requested": true,
+    "peak_gpu_total_used_mib": 5827.0,
+    "quality_override": 2,
+    "mission_override": -1,
+    "exit_code": 0,
+    "elapsed_seconds": 22.8,
+    "peak_working_set_mb": 5126.2,
+    "average_working_set_mb": 3488.2,
+    "log": "Saved/GardenBuild/release-battle.log"
+  },
+  {
+    "mode": "Backdrop",
+    "resolution_width": 2560,
+    "resolution_height": 1440,
+    "rtx_requested": true,
+    "dlss_quality_requested": false,
+    "peak_gpu_total_used_mib": 6149.0,
+    "quality_override": 2,
+    "mission_override": -1,
+    "exit_code": 0,
+    "elapsed_seconds": 21.43,
+    "peak_working_set_mb": 5020.5,
+    "average_working_set_mb": 3484.4,
+    "log": "Saved/GardenBuild/release-backdrop.log"
+  },
+  {
+    "mode": "UI",
+    "resolution_width": 1600,
+    "resolution_height": 900,
+    "rtx_requested": false,
+    "dlss_quality_requested": false,
+    "peak_gpu_total_used_mib": null,
+    "quality_override": -1,
+    "mission_override": -1,
+    "exit_code": 0,
+    "elapsed_seconds": 18.11,
+    "peak_working_set_mb": 2626.6,
+    "average_working_set_mb": 2105.1,
+    "log": "Saved/GardenBuild/release-ui.log"
+  },
+  {
+    "mode": "Smoke",
+    "resolution_width": 1600,
+    "resolution_height": 900,
+    "rtx_requested": false,
+    "dlss_quality_requested": false,
+    "peak_gpu_total_used_mib": null,
+    "quality_override": -1,
+    "mission_override": -1,
+    "exit_code": 0,
+    "elapsed_seconds": 27.37,
+    "peak_working_set_mb": 13620.8,
+    "average_working_set_mb": 7565.1,
+    "log": "Saved/GardenBuild/release-smoke.log"
+  }
+]

@@ -1,0 +1,14 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Release/
+Plugins/
+Imports/
+Backups/
+.vs/
+*.sln
+*.slnx
+*.suo
+Content/Garden/Imported/
+*.log
